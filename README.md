@@ -4,6 +4,10 @@
 - [Part 2: what the GPS module can really receive](#part-2-what-the-gps-module-can-really-receive), with the commands and the test app
 - Test app for F4HWN Fusion v8: [GNSSTest-0.5.zip](GNSSTest-0.5.zip)
 
+Discussion in the F4HWN firmware repo:
+- [Weak GPS, pinched cable](https://github.com/armel/uv-k10pro-firmware-custom/issues/17)
+- [GPS module, SBAS and GLONASS](https://github.com/armel/uv-k10pro-firmware-custom/issues/18)
+
 ## Part 1: the problem and the fix
 
 **Short version:** we bought three Quansheng UV-K10 Pro radios and all three have very poor GPS reception. I opened mine and found the thin GPS antenna cable squeezed between a diode and an inductor next to the USB-C port. I moved the cable a few millimetres to the side, and now the radio quickly finds many satellites, even in a room by a window where it did not work before. When I put the cable back, the fault came back.
